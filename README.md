@@ -1,5 +1,3 @@
-## Hi there 👋
-
 MEng Mechanical Engineering student at Imperial College London focusing on computational modeling, numerical optimization, and systems architecture.
 
 www.linkedin.com/in/josephw907
