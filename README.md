@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+MEng Mechanical Engineering student at Imperial College London focusing on computational modeling, numerical optimization, and systems architecture.
+
+www.linkedin.com/in/josephw907
+
 <!--
 **jojospahrep/jojospahrep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
